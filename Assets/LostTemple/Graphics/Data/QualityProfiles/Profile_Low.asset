@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca3c50d09445ad840a2f0a56d0419189, type: 3}
+  m_Name: Profile_Low
+  m_EditorClassIdentifier: Assembly-CSharp::LostTemple.Graphics.GraphicsQualityProfile
+  profileName: Low
+  tier: 2
+  unityQualityLevelIndex: 4
+  globalTextureMipmapLimit: 1
+  textureStreamingBudgetMB: 1024
+  anisotropicFiltering: 0
+  directionalShadowResolution: 1024
+  localShadowResolution: 512
+  shadowDistance: 35
+  volumetricFogEnabled: 0
+  volumetricFogMeanFreePathScale: 1.6
+  volumetricCloudsEnabled: 0
+  volumetricCloudsPrimarySteps: 0
+  aoEnabled: 0
+  aoQuality: 0
+  ssrEnabled: 0
+  ssrTransparentEnabled: 0
+  contactShadowsEnabled: 0
+  vegetationDensity: 0.38
+  foliageCullDistance: 25
+  lodBias: 0.55
+  dynamicResolutionEnabled: 1
+  minRenderScale: 70
+  maxRenderScale: 100
+  targetRenderScale: 85
+  antialiasingMode: 2
+  motionBlurEnabled: 0
+  depthOfFieldEnabled: 0
