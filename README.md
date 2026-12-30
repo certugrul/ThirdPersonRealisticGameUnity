@@ -40,7 +40,7 @@ All frames below are captured directly in real-time inside Unity 6.4 HDRP from t
 ## Key Technical Systems
 
 ### 1. Third-Person Character, Camera & Movement Feel
-- **`ThirdPersonPlayerController.cs`** — Grounded `CharacterController` driven by the New Input System with *The Last of Us*-inspired nonlinear braking (`plant` and `catch` phases), 3-tier gait jumps (`Stand`, `Walk`, `Run`), coyote time, jump buffering, dynamic turn banking, and crouch capsule transitions.
+- **`ThirdPersonPlayerController.cs`** — Grounded `CharacterController` driven by the New Input System with nonlinear braking (`plant` and `catch` phases), 3-tier gait jumps (`Stand`, `Walk`, `Run`), coyote time, jump buffering, dynamic turn banking, and crouch capsule transitions.
 - **`ThirdPersonCameraController.cs`** — Over-the-shoulder Cinemachine 2 (`2.10.7`) camera with shoulder swap, wall deocclusion, handheld breathing/walk/sprint sway, subtle turn dutch roll, landing dip inertia, and DualSense right-stick curve tuning.
 - **`PlayerBiomechanicsController.cs`**, **`PlayerFootIK.cs`**, **`PlayerIKController.cs`**, **`PlayerTraversalController.cs`**, **`PlayerFeelAudio.cs`**, **`DualSenseController.cs`** — Foot placement IK, upper-body IK adjustments, contextual traversal support, movement foley, and PlayStation DualSense haptic/rumble feedback.
 
@@ -76,7 +76,7 @@ All frames below are captured directly in real-time inside Unity 6.4 HDRP from t
 ThirdPersonRealisticGameUnity/
 ├── Assets/
 │   ├── Editor/                                # Scene & import automation tools
-│   │   ├── EllieAndLanternImportSetup.cs
+│   │   ├── LucyAndLanternImportSetup.cs
 │   │   ├── EnvironmentSetup/
 │   │   │   └── ForestFacilitySceneBuilder.cs
 │   │   └── PlayerSetup/
