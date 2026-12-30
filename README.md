@@ -9,7 +9,7 @@
 
 ![Lost Temple — Stormy Night Lantern Gameplay](docs/media/hero_storm_lantern.jpg)
 
-An atmospheric third-person survival and exploration vertical slice built in **Unity 6.4 HDRP**, inspired by *The Last of Us Part II*. The project focuses on photorealistic lighting, real-time dynamic weather, grounded human locomotion, secondary physics (pendulum lantern inertia and hair aerodynamics), and a modular graphics/performance framework targeting stable **1080p 60 FPS** on an **RTX 5050 Laptop GPU (8 GB VRAM)**.
+An atmospheric third-person survival and exploration vertical slice built in **Unity 6.4 HDRP**. The project focuses on photorealistic lighting, real-time dynamic weather, grounded human locomotion, secondary physics (pendulum lantern inertia and hair aerodynamics), and a modular graphics/performance framework targeting stable **1080p 60 FPS** on an **RTX 5050 Laptop GPU (8 GB VRAM)**.
 
 ---
 
