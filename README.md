@@ -35,6 +35,22 @@ All frames below are captured directly in real-time inside Unity 6.4 HDRP from t
 | :---: | :---: |
 | ![Dynamic weather — Stormy Night](docs/media/weather_storm_night.jpg) | ![Dynamic weather — Golden Hour](docs/media/weather_golden_hour.jpg) |
 
+### Secondary Physics, Foliage & Wet Surface Details
+
+| Lantern Ground Pickup (Frame-Accurate Reach) | Hair Aerodynamics, Canopy & Lantern Momentum |
+| :---: | :---: |
+| ![Lucy bending down to pick up the Vintage Storm Lantern](docs/media/lantern_ground_pickup.jpg) | ![Dynamic braid swing, lantern carry, and volumetric foliage canopy](docs/media/hair_and_lantern_momentum.jpg) |
+
+| Storm Sprint Lantern Swing & Puddle Reflections | Wet Road & Rain-Drop Ripple Surface Detail |
+| :---: | :---: |
+| ![Stormy night sprint with hinged lantern momentum and puddle reflections](docs/media/sprint_lantern_swing_puddles.jpg) | ![Stormy night road with wet puddle reflections](docs/media/storm_road_puddles.jpg) |
+
+- **Foliage, Canopy & Wind Motion:** Dense ferns, wild shrubs, forest-floor undergrowth, and multi-species trees driven by `EnvironmentWindMotion.cs` and `VegetationDensityController.cs`, with volumetric light shafts filtering through leaf geometry.
+- **Wet Surfaces & Real-Time GPU Puddle Ripples:** Road puddles powered by `RainRippleNormalGen.shader` and `StormWeatherController.cs` generate live GPU normal-map raindrop impact rings, paired with HDRP Screen Space Reflections of streetlamps and the warm lantern flame.
+- **Frame-Accurate Ground Lantern Pickup & Put-Down:** `VintageLanternPickup.cs` walks Lucy smoothly to the exact Frame-50 reach offset, blends `LanternPickup` / `LanternPutDown` into `LanternHoldLayer` without snapping, and locks the upright handle in a natural palm-down grip.
+- **Hinged Lantern Pendulum Momentum:** `Lantern_Handle` stays fixed in Lucy's hand while the lantern body swings freely on its eyelet hinge (`Lantern_BodySwingPivot`), reacting to linear acceleration inertia, turn whip, sprint stride, and storm wind gusts.
+- **Procedural Hair Aerodynamics:** `PlayerHairDynamics.cs` simulates Lucy's braid momentum across walk/sprint transitions, sharp stops, and dynamic wind speeds while clamping against body penetration.
+
 ---
 
 ## Key Technical Systems
